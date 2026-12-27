@@ -4,9 +4,11 @@
 
 它会跟着指针呼吸、拖尾、收缩，而真正的系统光标被藏了起来 —— 有那么一瞬间，你会觉得桌面变成了游戏里的一关。
 
-macOS 和 Windows 都能用，直接去 [Releases](https://github.com/ccrichard3/WoGCursormouse/releases) 下最新版就行。
+macOS 和 Windows 都能用，请按系统下载对应版本。
 
-**[macOS 1.1.0 Beta 1](https://github.com/ccrichard3/WoGCursormouse/releases/tag/v1.1.0-beta.1)**（Apple 芯片，macOS 13 或更高版本）：拖尾采样和贝塞尔曲线改用 Rust 计算，不用另装 Rust。缩短拖尾时会立即生效。想继续用稳定版或下载 Windows 版，请选 [1.0.1](https://github.com/ccrichard3/WoGCursormouse/releases/tag/v1.0.1)。
+**[macOS 1.1.0](https://github.com/ccrichard3/WoGCursormouse/releases/tag/v1.1.0)**（Apple 芯片，macOS 13 或更高版本）：拖尾采样和贝塞尔曲线改用 Rust 计算，不用另装 Rust。缩短拖尾时会立即生效。
+
+Windows 版保持不变，请下载 [1.0.1](https://github.com/ccrichard3/WoGCursormouse/releases/tag/v1.0.1)。
 
 ## 先看看效果
 
@@ -90,7 +92,7 @@ trailing blob follows your pointer while the real system cursor is hidden.
 Prebuilt binaries for **macOS (Apple silicon)** and **Windows (.NET Framework 4.8)** are on the
 [Releases](https://github.com/ccrichard3/WoGCursormouse/releases) page. This repository ships prebuilt binaries; the application source is not published.
 
-[macOS 1.1.0 Beta 1](https://github.com/ccrichard3/WoGCursormouse/releases/tag/v1.1.0-beta.1) (Apple silicon, macOS 13+) uses Rust for trail sampling and Bézier curves. No Rust installation is needed. Shortening the trail now takes effect on the next sample. The stable macOS and Windows builds remain at 1.0.1.
+[macOS 1.1.0](https://github.com/ccrichard3/WoGCursormouse/releases/tag/v1.1.0) (Apple silicon, macOS 13+) uses Rust for trail sampling and Bézier curves. No Rust installation is needed. Shortening the trail now takes effect on the next sample. The [Windows build](https://github.com/ccrichard3/WoGCursormouse/releases/tag/v1.0.1) remains at 1.0.1.
 
 - **macOS**: open the `.dmg`, drag `WoGCursormouse.app` to Applications, then launch it. Menu-bar app.
   It is ad-hoc signed and not notarised, so right-click → Open the first time (or
